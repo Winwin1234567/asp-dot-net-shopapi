@@ -1,0 +1,10 @@
+using ShopApi.DTOs;
+
+namespace ShopApi.Services;
+
+public interface ICategoryService
+{
+    Task<IEnumerable<CategoryDto>> GetAllAsync();
+    Task<CategoryDto?> GetByIdAsync(int id);
+    Task<CategoryDto> CreateAsync(CreateCategoryDto dto);
+}
